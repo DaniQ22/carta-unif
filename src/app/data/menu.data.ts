@@ -327,6 +327,7 @@ export const PLATOS: Dish[] = [
     nombre: 'Sándwich Clásico',
     descripcion: 'Pan francés con jamón, mozzarella, lechuga cogollo, tomate y salsa de la casa, con papas a la francesa.',
     precio: 16500,
+    imagen: cloudinaryUrl('WhatsApp_Image_2026-12-01_at_5.23.29_PM.jpg'),
     etiquetas: ['Hamburguesas y sándwiches'],
     ingredientes: ['Pan francés', 'Jamón', 'Queso mozzarella', 'Lechuga cogollo', 'Tomate', 'Salsa de la casa', 'Papa a la francesa'],
   },
